@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reviews · Life of Pie — Homemade Bakery</title>
+<meta name="description" content="Read what our customers say about Life of Pie, and leave your own review.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== HEADER (shared) ===== -->
+<header>
+  <div class="wrap nav">
+    <a href="index.html#home" class="brand">
+      <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="23" fill="#2e4c66"/>
+        <circle cx="24" cy="24" r="17.5" fill="none" stroke="#f7f1e3" stroke-width="1.1" stroke-dasharray="1.5 3"/>
+        <path d="M24 19 L18.6 13.4 A3.3 3.3 0 0 1 24 10 A3.3 3.3 0 0 1 29.4 13.4 Z" fill="#e58fa6"/>
+        <rect x="12" y="25.5" width="24" height="7" rx="3.5" fill="#f7f1e3"/>
+        <rect x="6.5" y="27.3" width="6.2" height="3.4" rx="1.7" fill="#f7f1e3"/>
+        <rect x="35.3" y="27.3" width="6.2" height="3.4" rx="1.7" fill="#f7f1e3"/>
+        <circle cx="16.5" cy="29" r="1" fill="#e58fa6"/><circle cx="31.5" cy="29" r="1" fill="#e58fa6"/>
+      </svg>
+      <span class="logo-text">Life of Pie<small>HOMEMADE BAKERY</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#menu">Menu</a>
+      <a href="index.html#story">Our Story</a>
+      <a href="reviews.html" class="active">Reviews</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="cart-btn" id="cartOpenBtn" aria-label="Open cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="21" r="1.3"/><circle cx="18" cy="21" r="1.3"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+        <span class="cart-count" id="cartCount" style="display:none">0</span>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">&#9776;</button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== REVIEWS HERO ===== -->
+<section class="rev-hero">
+  <div class="wrap">
+    <span class="tag">Customer Love</span>
+    <h1>What our customers say</h1>
+    <p>Real words from the people who've shared our cakes, cookies and coffee. Tried something from Life of Pie? We'd love to hear about it.</p>
+    <div class="rev-avg">
+      <div class="num" id="avgNum">5.0</div>
+      <div><div class="stars" id="avgStars">★★★★★</div><div class="cnt" id="avgCount">5 reviews</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REVIEWS GRID ===== -->
+<section>
+  <div class="wrap rev-grid">
+    <div class="rev-list" id="reviewsList"></div>
+    <div class="rev-form">
+      <h3>Leave a review</h3>
+      <p class="sub">Your feedback helps Pawni & Chaitanyaa get even better.</p>
+      <form id="reviewForm">
+        <div class="field"><label>Your Name</label><input type="text" id="revName" placeholder="e.g. Aditi Sharma"></div>
+        <div class="field">
+          <label>Your Rating</label>
+          <div class="star-pick" id="starPick">
+            <span data-v="1">★</span><span data-v="2">★</span><span data-v="3">★</span><span data-v="4">★</span><span data-v="5">★</span>
+          </div>
+        </div>
+        <div class="field"><label>Your Review</label><textarea id="revText" placeholder="Tell us what you loved…"></textarea></div>
+        <button type="submit" class="btn btn-pink" style="width:100%">Post Review</button>
+        <div class="form-msg" id="revMsg"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER (shared) ===== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot">
+        <div class="foot-brand">
+          <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true">
+            <circle cx="24" cy="24" r="23" fill="#4a6f8f"/>
+            <circle cx="24" cy="24" r="17.5" fill="none" stroke="#f7f1e3" stroke-width="1.1" stroke-dasharray="1.5 3"/>
+            <path d="M24 19 L18.6 13.4 A3.3 3.3 0 0 1 24 10 A3.3 3.3 0 0 1 29.4 13.4 Z" fill="#e58fa6"/>
+            <rect x="12" y="25.5" width="24" height="7" rx="3.5" fill="#f7f1e3"/>
+            <rect x="6.5" y="27.3" width="6.2" height="3.4" rx="1.7" fill="#f7f1e3"/>
+            <rect x="35.3" y="27.3" width="6.2" height="3.4" rx="1.7" fill="#f7f1e3"/>
+          </svg>
+          <span class="logo-text">Life of Pie<small>HOMEMADE BAKERY</small></span>
+        </div>
+        <p class="ab">A tiny home bakery by Pawni & Chaitanyaa. Fresh cakes, pastries and breads — baked with love and delivered with a smile.</p>
+      </div>
+      <div class="foot"><h5>Explore</h5><ul><li><a href="index.html#menu">Menu</a></li><li><a href="index.html#story">Our Story</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="index.html#custom">Custom Cakes</a></li><li><a href="index.html#contact">Contact</a></li></ul></div>
+      <div class="foot"><h5>Find Us</h5><ul><li>Rajendra Nagar,<br>behind Tanki Hall</li><li>+91 88715 36802</li><li>Mon–Sat · 9 AM–8 PM</li><li>Home delivery available</li></ul></div>
+    </div>
+    <div class="foot-bottom">© 2026 Life of Pie · Homemade Bakery. Handmade by Pawni & Chaitanyaa.</div>
+  </div>
+</footer>
+
+<!-- shared overlay + cart (so the cart works on this page too) -->
+<div class="overlay" id="overlay"></div>
+<div class="modal" id="productModal" role="dialog" aria-modal="true" style="display:none"><div class="modal-grid"><div class="modal-img" id="modalImg"></div><div class="modal-body" id="modalBody"></div></div><div class="similar" id="modalSimilar"></div></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+  <div class="cart-head"><h3>Your Cart</h3><button id="cartCloseBtn" aria-label="Close cart">×</button></div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-foot" id="cartFoot" style="display:none">
+    <div class="cart-line"><span>Subtotal</span><span id="cartSub">₹0</span></div>
+    <div class="cart-line"><span>Delivery</span><span>Calculated on confirmation</span></div>
+    <div class="cart-total"><span>Total</span><span id="cartGrand">₹0</span></div>
+    <button class="btn btn-pink" id="checkoutBtn">Order on WhatsApp</button>
+    <p class="cart-note">You'll be taken to WhatsApp with your order ready to send.</p>
+  </div>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
